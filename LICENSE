@@ -1,0 +1,42 @@
+MIT License
+
+Copyright (c) 2024 Discord Bot Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+ภาษาไทย (Thai Translation):
+
+สิทธิ์การใช้ MIT
+
+ลิขสิทธิ์ (c) 2024 ผู้มีส่วนร่วม Discord Bot
+
+อนุญาตให้บุคคลใดก็ตามที่ได้รับสำเร็จของซอฟต์แวร์นี้และไฟล์เอกสารที่เกี่ยวข้อง 
+("ซอฟต์แวร์") ดำเนินการอย่างใดอย่างหนึ่งกับซอฟต์แวร์ได้โดยไม่มีข้อจำกัด รวมถึงแต่ไม่จำกัด 
+การใช้ สำเร็จ ปรับปรุง รวม เผยแพร่ แจกจ่าย และอนุญาต และ/หรือขายสำเร็จของซอฟต์แวร์ 
+และสิ่งที่ซอฟต์แวร์ให้มา โดยต้องปฏิบัติตามเงื่อนไขดังต่อไปนี้:
+
+ประกาศลิขสิทธิ์และการอนุญาตนี้ต้องรวมอยู่ในสำเร็จทั้งหมดหรือส่วนใหญ่ของซอฟต์แวร์
+
+ซอฟต์แวร์นี้ได้รับการให้สิ่งแวดล้อมตามที่เป็นอยู่ โดยไม่มีการรับประกันใด ๆ ชนิดใด ทั้งโดยชัดแจ้ง 
+หรือโดยนัยอย่างมี ดำเนินการ รวมถึงแต่ไม่จำกัด การรับประกันของพาณิชยกรรม การเหมาะสม 
+เพื่อวัตถุประสงค์เฉพาะ และการไม่ล่วงละเมิด ในกรณีใด ผู้เขียนหรือผู้ถือลิขสิทธิ์ไม่ต้องรับผิด 
+สำหรับการเรียกร้อง ความเสียหาย หรือหนี้สิน ไม่ว่าจะในสินค้า วินาทีสัญญา โจทก์อื่น ๆ หรือการกระทำใด ๆ 
+อื่น ๆ อันเกิดจากการใช้หรือการเกี่ยวข้องกับซอฟต์แวร์ในอื่น ๆ
